@@ -1,0 +1,20 @@
+:root {
+    --background: #FFFFFF;
+    --primary: #FF0000;
+    --secondary: #00FF00;
+}
+
+.topNavGrid {
+    display: grid;
+    grid-template-rows: 40px, 100vh;
+    gap: 0px;
+}
+
+body {
+    background-color: #CC23FF;
+}
+
+.navigationLeft {
+    display: flex;
+    justify-content: flex-start;
+}
