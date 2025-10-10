@@ -6,7 +6,20 @@
 
 .topNavGrid {
     display: grid;
-    grid-template-rows: 40px, 100vh;
+    grid-template-rows: 1fr;
+    gap: 0px;
+}
+
+nav {
+    background-color: var(--background);
+    border-bottom: 1px solid black;
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+}
+
+.bottomNavGrid {
+    display: grid;
+    grid-template-rows: 1fr;
     gap: 0px;
 }
 
@@ -21,15 +34,8 @@ h1 {
 
 body {
     background-image: url("background.jpeg");
-    background-repeat: no-repeat;
+    background-repeat: repeat;
     background-size: cover;
-}
-
-nav {
-    background-color: var(--background);
-    border-bottom: 1px solid black;
-    display: grid;
-    grid-template-columns: 4fr 1fr;
 }
 
 nav a {
@@ -45,22 +51,6 @@ nav a:hover {
     border-bottom: 2px solid var(--primary);
 }
 
-.grid-1 {
-    display: grid;
-    grid-template-rows: 40px, 100vh;
-    gap: 0px;
-}
-
-.grid-2 {
-    display: grid;
-    grid-template-columns: 1fr 5fr;
-}
-
-.grid-3 {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-}
-
 .card {
     padding: 10px;
     margin: 20px;
@@ -74,16 +64,6 @@ nav a:hover {
 .card:hover {
     box-shadow: -1px -1px 15px 2px gray;
     background-color: #ffffff;
-}
-
-.left {
-    display: flex;
-    justify-content: flex-start;
-}
-
-.right {
-    display: flex;
-    justify-content: flex-end;
 }
 
 footer {
