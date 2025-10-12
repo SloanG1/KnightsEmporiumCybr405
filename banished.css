@@ -10,21 +10,21 @@ div {
 }
 
 nav {
-    background-color: var(--background);
-    border-bottom: 1px solid black;
+    background-color: lightgray;
     display: grid;
     grid-template-columns: 10fr 1fr;
+    border: 1px solid darkgray;
 }
 
 nav a {
-    padding: 10px;
+    padding: 15px;
     text-align: center;
     color: black;
     text-decoration: none;
+    border: 1px solid darkgray;
 }
-
 nav a:hover {
-    background-color: lightgray;
+    background-color: darkgray;
     border: 1px solid black;
 }
 
@@ -44,7 +44,15 @@ nav a:hover {
 
 .banishedGrid {
     display:grid;
-    grid-template-columns: 1fr, 1fr;
+    grid-template-columns: 1fr;
+}
+
+.subgrid {
+    display: flex;
+    flex-direction:row;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
 }
 
 h1 {
@@ -58,14 +66,16 @@ h3 {
 }
 
 .banished_images {
-    width: 100px;
-    height: 10px;
-    image-rendering: pixelated;
+    height: 200px;
 }
 
-img {
-    width: 400px;
-    padding: 20px;
+.banished_description {
+    background-color: lightgray;
+    height: 200px;
+    overflow-wrap:break-word;
+    font-size: 1em;
+    font-family:'Courier New', Courier, monospace;
+    
 }
 
 footer {
