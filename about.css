@@ -1,4 +1,4 @@
-/*Written by Connor Beachler*/
+/*Written By Connor Beachler*/
 .header {
     background-color: gray;
     text-decoration: none;
@@ -19,6 +19,18 @@
 
 .header div:first-child a:last-child {
     margin-right: 0;
+}
+
+.header div:last-child {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header img {
+    height: 40px;
+    width: auto;
+    border-radius: 8px;
 }
 
 .header a:hover {
