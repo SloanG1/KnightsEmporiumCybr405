@@ -21,6 +21,18 @@
     margin-right: 0;
 }
 
+.header div:last-child {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header img {
+    height: 40px;
+    width: auto;
+    border-radius: 8px;
+}
+
 .header a:hover {
     color: #d4af37;
 }
