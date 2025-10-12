@@ -66,16 +66,18 @@ h3 {
 }
 
 .banished_images {
-    height: 200px;
+    height: 220px;
+    padding: 10px;
 }
 
 .banished_description {
+    padding: 10px;
     background-color: lightgray;
     height: 200px;
     overflow-wrap:break-word;
     font-size: 1em;
     font-family:'Courier New', Courier, monospace;
-    
+    border-radius: 10px 10px 10px 10px;
 }
 
 footer {
