@@ -43,7 +43,7 @@ a {
 }
 
 body {
-    background-color: #1F2933;
+    background-image: url("assets/background.jpeg");
     font-family: 'Times New Roman', Times, serif;
 }
 
@@ -122,4 +122,19 @@ body {
 
 .search-bar button:hover {
     background-color: #b8962f;
+}
+
+h3 {
+    padding-right: 30px;
+}
+
+footer {
+   position: fixed;
+   font-family: 'Times New Roman', Times, serif;
+   left: 0;
+   bottom: 0;
+   width: 100%;
+   background-color: darkgray;
+   color: black;
+   text-align: right;
 }

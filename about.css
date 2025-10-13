@@ -43,7 +43,9 @@ a {
 }
 
 body {
-    background-color: #1F2933;
+    background-image: url("assets/background.jpeg");
+    background-repeat: repeat;
+    background-size: cover;
     color: white;
     font-family: 'Times New Roman', Times, serif;
 }
@@ -87,4 +89,18 @@ h1 {
     font-size: 22px;
     color: #d4af37;
     text-align: center;
+}
+
+h3 {
+    padding-right: 30px;
+}
+footer {
+   position: fixed;
+   font-family: 'Times New Roman', Times, serif;
+   left: 0;
+   bottom: 0;
+   width: 100%;
+   background-color: darkgray;
+   color: black;
+   text-align: right;
 }
